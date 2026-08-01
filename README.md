@@ -37,7 +37,7 @@ Discover my latest photography and design projects across the web. Here is where
 ### 📬 Let's Collaborate!
 I am always open to discussing freelance photography projects, creative design work, or brand collaborations.
 
-> 📩 **Contact me via Email:** [আপনার_ইমেইল_এখানে_দিন@gmail.com](mailto:আপনার_ইমেইল_এখানে_দিন@gmail.com)  
+> 📩 **Contact me via Email:** imailakib@gmail.com 
 > 🔍 **Find me on Google:** Just search for **@nuraalamakib**
 
 <p align="center">
